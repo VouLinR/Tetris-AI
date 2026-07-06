@@ -300,16 +300,14 @@ void Game::gameInput()
 
                 if (ButtonRectAI1.contains({static_cast<float>(mouseButtonReleased->position.x), static_cast<float>(mouseButtonReleased->position.y)}))
                 {
-                    bool enabled = !player1.isAutoPlayEnabled();
-                    player1.setAutoPlayEnabled(enabled);
-                    player1AI.setEnabled(enabled);
+                    player1.useAI = !player1.useAI;
+                    player1AI = player1.useAI;
                 }
 
                 if (ButtonRectAI2.contains({static_cast<float>(mouseButtonReleased->position.x), static_cast<float>(mouseButtonReleased->position.y)}))
                 {
-                    bool enabled = !player2.isAutoPlayEnabled();
-                    player2.setAutoPlayEnabled(enabled);
-                    player2AI.setEnabled(enabled);
+                    player2.useAI = !player2.useAI;
+                    player2AI = player2.useAI;
                 }
             }
         }
@@ -455,8 +453,8 @@ void Game::DrawModeButtons()
         window.draw(text);
     };
 
-    drawToggle(ButtonRectAI1, player1.isAutoPlayEnabled(), player1.isAutoPlayEnabled() ? L"P1 AI" : L"P1 手动");
-    drawToggle(ButtonRectAI2, player2.isAutoPlayEnabled(), player2.isAutoPlayEnabled() ? L"P2 AI" : L"P2 手动");
+    drawToggle(ButtonRectAI1, player1.useAI, player1.useAI ? L"P1 AI" : L"P1 手动");
+    drawToggle(ButtonRectAI2, player2.useAI, player2.useAI ? L"P2 AI" : L"P2 手动");
 }
 void Game::DrawResults()
 {
@@ -484,11 +482,7 @@ void Game::gameLogic()
     player1.timer += time;
     player2.timer += time;
 
-    if (player1.isAutoPlayEnabled())
-        player1AI.update(player1);
-    if (player2.isAutoPlayEnabled())
-        player2AI.update(player2);
-
+    // AI通过 Tetris::Logic() 内部的 useAI 标志自行驱动，无需外部 update 调用
     player1.Logic();
     player2.Logic();
     isGameOver = (player1.isGameOver || player2.isGameOver);

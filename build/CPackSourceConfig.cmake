@@ -43,7 +43,7 @@ set(CPACK_OUTPUT_CONFIG_FILE "E:/novel/gameText/s101cmake-sfml-tetris-main/base2
 set(CPACK_PACKAGE_CONTACT "contact@example.com")
 set(CPACK_PACKAGE_DEFAULT_LOCATION "/")
 set(CPACK_PACKAGE_DESCRIPTION_FILE "D:/mingw64/share/cmake-3.30/Templates/CPack.GenericDescription.txt")
-set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "CMake-SFML-Trtris")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "CMake-SFML-Tetris")
 set(CPACK_PACKAGE_FILE_NAME "Tetris-1.0.0-Source")
 set(CPACK_PACKAGE_INSTALL_DIRECTORY "Tetris 1.0.0")
 set(CPACK_PACKAGE_INSTALL_REGISTRY_KEY "Tetris 1.0.0")

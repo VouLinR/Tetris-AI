@@ -8,6 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/Game.cpp" "CMakeFiles/main.dir/src/Game.cpp.obj" "gcc" "CMakeFiles/main.dir/src/Game.cpp.obj.d"
+  "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PD.cpp" "CMakeFiles/main.dir/src/PD.cpp.obj" "gcc" "CMakeFiles/main.dir/src/PD.cpp.obj.d"
+  "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/Tetris.cpp" "CMakeFiles/main.dir/src/Tetris.cpp.obj" "gcc" "CMakeFiles/main.dir/src/Tetris.cpp.obj.d"
   "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/main.cpp" "CMakeFiles/main.dir/src/main.cpp.obj" "gcc" "CMakeFiles/main.dir/src/main.cpp.obj.d"
   )
 

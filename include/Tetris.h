@@ -13,6 +13,7 @@
 #include <sstream>
 #include <vector>
 #include "PD.h"
+#include "GATrainer.h"   // for loadPDWeightsFromFile
 
 #define GRIDSIZE 35
 #define STAGE_WIDTH 10
@@ -153,6 +154,7 @@ public:
 	void newShapeFunc();
 	void animationFunc(int i);
 	void isWin();
+	void lockCurrentPiece();
 
 	// ==================== AI (PD算法) 支持 ====================
 	bool useAI = false;		 // 是否启用AI托管
@@ -163,6 +165,7 @@ public:
 	static bool fastAI;		 // AI加速模式（全局开关）
 
 	// PD决策：枚举所有旋转×列，选最优落点
+	// 权重来源：优先读取 ./data/pd_weights.txt，失败则使用 Dellacherie 默认值
 	void aiChoosePD(int &outRotation, int &outX,
 					const PDWeights &w = PDWeightsPreset::Dellacherie);
 
@@ -171,5 +174,9 @@ public:
 
 	// 纯旋转模拟（无墙踢），用于AI枚举旋转状态
 	static std::vector<sf::Vector2i> simulateRotate(
-		const std::vector<sf::Vector2i> &sq);
+	    const std::vector<sf::Vector2i> &sq);
+
+	// 兼容旧接口
+	void setAutoPlayEnabled(bool enabled) { useAI = enabled; }
+	bool isAutoPlayEnabled() const { return useAI; }
 };

@@ -191,17 +191,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named GameLib
+# Target rules for targets named main
 
 # Build rule for target.
-GameLib: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 GameLib
-.PHONY : GameLib
+main: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 main
+.PHONY : main
 
 # fast build rule for target.
-GameLib/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/build
-.PHONY : GameLib/fast
+main/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/build
+.PHONY : main/fast
 
 #=============================================================================
 # Target rules for targets named ga_train
@@ -215,19 +215,6 @@ ga_train: cmake_check_build_system
 ga_train/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/build
 .PHONY : ga_train/fast
-
-#=============================================================================
-# Target rules for targets named main
-
-# Build rule for target.
-main: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 main
-.PHONY : main
-
-# fast build rule for target.
-main/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/build
-.PHONY : main/fast
 
 #=============================================================================
 # Target rules for targets named sfml-system
@@ -427,7 +414,7 @@ src/Game.obj: src/Game.cpp.obj
 
 # target to build an object file
 src/Game.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Game.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Game.cpp.obj
 .PHONY : src/Game.cpp.obj
 
 src/Game.i: src/Game.cpp.i
@@ -435,7 +422,7 @@ src/Game.i: src/Game.cpp.i
 
 # target to preprocess a source file
 src/Game.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Game.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Game.cpp.i
 .PHONY : src/Game.cpp.i
 
 src/Game.s: src/Game.cpp.s
@@ -443,42 +430,42 @@ src/Game.s: src/Game.cpp.s
 
 # target to generate assembly for a file
 src/Game.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Game.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Game.cpp.s
 .PHONY : src/Game.cpp.s
 
-src/PDAIController.obj: src/PDAIController.cpp.obj
-.PHONY : src/PDAIController.obj
+src/PD.obj: src/PD.cpp.obj
+.PHONY : src/PD.obj
 
 # target to build an object file
-src/PDAIController.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.obj
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj
-.PHONY : src/PDAIController.cpp.obj
+src/PD.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/PD.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PD.cpp.obj
+.PHONY : src/PD.cpp.obj
 
-src/PDAIController.i: src/PDAIController.cpp.i
-.PHONY : src/PDAIController.i
+src/PD.i: src/PD.cpp.i
+.PHONY : src/PD.i
 
 # target to preprocess a source file
-src/PDAIController.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.i
-.PHONY : src/PDAIController.cpp.i
+src/PD.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/PD.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PD.cpp.i
+.PHONY : src/PD.cpp.i
 
-src/PDAIController.s: src/PDAIController.cpp.s
-.PHONY : src/PDAIController.s
+src/PD.s: src/PD.cpp.s
+.PHONY : src/PD.s
 
 # target to generate assembly for a file
-src/PDAIController.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.s
-.PHONY : src/PDAIController.cpp.s
+src/PD.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/PD.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PD.cpp.s
+.PHONY : src/PD.cpp.s
 
 src/Tetris.obj: src/Tetris.cpp.obj
 .PHONY : src/Tetris.obj
 
 # target to build an object file
 src/Tetris.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Tetris.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Tetris.cpp.obj
 .PHONY : src/Tetris.cpp.obj
 
 src/Tetris.i: src/Tetris.cpp.i
@@ -486,7 +473,7 @@ src/Tetris.i: src/Tetris.cpp.i
 
 # target to preprocess a source file
 src/Tetris.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Tetris.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Tetris.cpp.i
 .PHONY : src/Tetris.cpp.i
 
 src/Tetris.s: src/Tetris.cpp.s
@@ -494,7 +481,7 @@ src/Tetris.s: src/Tetris.cpp.s
 
 # target to generate assembly for a file
 src/Tetris.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Tetris.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\main.dir\build.make CMakeFiles/main.dir/src/Tetris.cpp.s
 .PHONY : src/Tetris.cpp.s
 
 src/ga_train_main.obj: src/ga_train_main.cpp.obj
@@ -561,7 +548,6 @@ help:
 	@echo ... rebuild_cache
 	@echo ... test
 	@echo ... FLAC
-	@echo ... GameLib
 	@echo ... benchmark_residual
 	@echo ... freetype
 	@echo ... ga_train
@@ -582,9 +568,9 @@ help:
 	@echo ... src/Game.obj
 	@echo ... src/Game.i
 	@echo ... src/Game.s
-	@echo ... src/PDAIController.obj
-	@echo ... src/PDAIController.i
-	@echo ... src/PDAIController.s
+	@echo ... src/PD.obj
+	@echo ... src/PD.i
+	@echo ... src/PD.s
 	@echo ... src/Tetris.obj
 	@echo ... src/Tetris.i
 	@echo ... src/Tetris.s

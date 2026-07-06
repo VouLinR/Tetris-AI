@@ -83,31 +83,82 @@ CMakeFiles/main.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/main.cpp.s"
 	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\main.cpp -o CMakeFiles\main.dir\src\main.cpp.s
 
+CMakeFiles/main.dir/src/Game.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/Game.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/Game.cpp.obj: E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/Game.cpp
+CMakeFiles/main.dir/src/Game.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/Game.cpp.obj"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/Game.cpp.obj -MF CMakeFiles\main.dir\src\Game.cpp.obj.d -o CMakeFiles\main.dir\src\Game.cpp.obj -c E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Game.cpp
+
+CMakeFiles/main.dir/src/Game.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/Game.cpp.i"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Game.cpp > CMakeFiles\main.dir\src\Game.cpp.i
+
+CMakeFiles/main.dir/src/Game.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/Game.cpp.s"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Game.cpp -o CMakeFiles\main.dir\src\Game.cpp.s
+
+CMakeFiles/main.dir/src/Tetris.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/Tetris.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/Tetris.cpp.obj: E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/Tetris.cpp
+CMakeFiles/main.dir/src/Tetris.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/Tetris.cpp.obj"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/Tetris.cpp.obj -MF CMakeFiles\main.dir\src\Tetris.cpp.obj.d -o CMakeFiles\main.dir\src\Tetris.cpp.obj -c E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Tetris.cpp
+
+CMakeFiles/main.dir/src/Tetris.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/Tetris.cpp.i"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Tetris.cpp > CMakeFiles\main.dir\src\Tetris.cpp.i
+
+CMakeFiles/main.dir/src/Tetris.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/Tetris.cpp.s"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\Tetris.cpp -o CMakeFiles\main.dir\src\Tetris.cpp.s
+
+CMakeFiles/main.dir/src/PD.cpp.obj: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/src/PD.cpp.obj: CMakeFiles/main.dir/includes_CXX.rsp
+CMakeFiles/main.dir/src/PD.cpp.obj: E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PD.cpp
+CMakeFiles/main.dir/src/PD.cpp.obj: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/src/PD.cpp.obj"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/PD.cpp.obj -MF CMakeFiles\main.dir\src\PD.cpp.obj.d -o CMakeFiles\main.dir\src\PD.cpp.obj -c E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp
+
+CMakeFiles/main.dir/src/PD.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/PD.cpp.i"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp > CMakeFiles\main.dir\src\PD.cpp.i
+
+CMakeFiles/main.dir/src/PD.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/PD.cpp.s"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp -o CMakeFiles\main.dir\src\PD.cpp.s
+
 # Object files for target main
 main_OBJECTS = \
-"CMakeFiles/main.dir/src/main.cpp.obj"
+"CMakeFiles/main.dir/src/main.cpp.obj" \
+"CMakeFiles/main.dir/src/Game.cpp.obj" \
+"CMakeFiles/main.dir/src/Tetris.cpp.obj" \
+"CMakeFiles/main.dir/src/PD.cpp.obj"
 
 # External object files for target main
 main_EXTERNAL_OBJECTS =
 
 bin/main.exe: CMakeFiles/main.dir/src/main.cpp.obj
+bin/main.exe: CMakeFiles/main.dir/src/Game.cpp.obj
+bin/main.exe: CMakeFiles/main.dir/src/Tetris.cpp.obj
+bin/main.exe: CMakeFiles/main.dir/src/PD.cpp.obj
 bin/main.exe: CMakeFiles/main.dir/build.make
-bin/main.exe: libGameLib.a
-bin/main.exe: _deps/sfml-build/lib/libsfml-graphics-s-d.a
-bin/main.exe: _deps/sfml-build/lib/libfreetyped.a
-bin/main.exe: _deps/sfml-build/lib/libsfml-window-s-d.a
-bin/main.exe: _deps/sfml-build/lib/libsfml-audio-s-d.a
-bin/main.exe: _deps/sfml-build/lib/libvorbisfiled.a
-bin/main.exe: _deps/sfml-build/lib/libvorbisencd.a
-bin/main.exe: _deps/sfml-build/lib/libvorbisd.a
-bin/main.exe: _deps/sfml-build/lib/libFLACd.a
-bin/main.exe: _deps/sfml-build/lib/liboggd.a
-bin/main.exe: _deps/sfml-build/lib/libsfml-network-s-d.a
-bin/main.exe: _deps/sfml-build/lib/libsfml-system-s-d.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-graphics-s.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-window-s.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-system-s.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-audio-s.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-network-s.a
+bin/main.exe: _deps/sfml-build/lib/libfreetype.a
+bin/main.exe: _deps/sfml-build/lib/libvorbisfile.a
+bin/main.exe: _deps/sfml-build/lib/libvorbisenc.a
+bin/main.exe: _deps/sfml-build/lib/libvorbis.a
+bin/main.exe: _deps/sfml-build/lib/libFLAC.a
+bin/main.exe: _deps/sfml-build/lib/libogg.a
+bin/main.exe: _deps/sfml-build/lib/libsfml-system-s.a
 bin/main.exe: CMakeFiles/main.dir/linkLibs.rsp
 bin/main.exe: CMakeFiles/main.dir/objects1.rsp
 bin/main.exe: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable bin\main.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable bin\main.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\main.dir\link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Copying data directory to output directory"
 	D:\mingw64\bin\cmake.exe -E copy_directory E:/novel/gameText/s101cmake-sfml-tetris-main/base2/data E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/bin/data

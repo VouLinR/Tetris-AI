@@ -1,2 +1,2 @@
-D:\mingw64\bin\ar.exe qc ..\..\sfml-build\lib\libvorbisfiled.a CMakeFiles/vorbisfile.dir/vorbisfile.c.obj
-D:\mingw64\bin\ranlib.exe ..\..\sfml-build\lib\libvorbisfiled.a
+D:\mingw64\bin\ar.exe qc ..\..\sfml-build\lib\libvorbisfile.a CMakeFiles/vorbisfile.dir/vorbisfile.c.obj
+D:\mingw64\bin\ranlib.exe ..\..\sfml-build\lib\libvorbisfile.a

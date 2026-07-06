@@ -4,7 +4,6 @@
 #include <iostream>
 #include <sstream>
 #include "Tetris.h"
-#include "PDAIController.h"
 
 #define  INFO_CORNER_X			560
 #define  INFO_CORNER_Y			290
@@ -57,7 +56,6 @@ public:
 	SoundBuffer sbWin, sbBoom;
 	Sound soundWin, soundBoom;
 	Music bkMusic;
-	PDAIController player1AI, player2AI;
 	// A Clock starts counting as soon as it's created
 	sf::Clock gameClock, mouseClickTimer;
 

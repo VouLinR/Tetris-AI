@@ -1,8 +1,9 @@
-// GA 权重训练器入口
-// 命令行运行此程序，将以遗传算法自动搜索最优的 AI 权重
+// GA 权重训练器入口（PD 六参数版）
 // 编译：cmake --build build --target ga_train
-// 运行：./build/bin/ga_train
-// 可选：./build/bin/ga_train --pop 100 --gen 200 --seed 42
+// 运行：./build/bin/ga_train [--pop 100] [--gen 200] [--seed 42] [-o weights.txt]
+//
+// 输出：最优 PD6 权重写入指定 txt 文件（默认 pd_weights.txt）
+// 游戏启动时会自动读取 ./data/pd_weights.txt 作为权重配置
 
 #include "GATrainer.h"
 
@@ -14,37 +15,39 @@
 int main(int argc, char* argv[])
 {
     GATrainerConfig config;
-    config.populationSize    = 50;
-    config.generations       = 100;
-    config.gamesPerEvaluation = 5;
-    config.tournamentSize    = 3;
-    config.mutationRate      = 0.15f;
-    config.mutationStrength  = 0.08f;
-    config.crossoverRate     = 0.7f;
+    std::string outputPath = "pd_weights.txt";
 
     uint32_t seed = static_cast<uint32_t>(std::time(nullptr));
 
-    // 简单命令行解析
-    for (int i = 1; i < argc - 1; i += 2)
+    for (int i = 1; i < argc; ++i)
     {
         std::string arg = argv[i];
-        if (arg == "--pop")       config.populationSize = std::stoi(argv[i + 1]);
-        else if (arg == "--gen")  config.generations = std::stoi(argv[i + 1]);
-        else if (arg == "--games") config.gamesPerEvaluation = std::stoi(argv[i + 1]);
-        else if (arg == "--mut")  config.mutationRate = std::stof(argv[i + 1]);
-        else if (arg == "--seed") seed = static_cast<uint32_t>(std::stoull(argv[i + 1]));
+        if (arg == "--pop" && i + 1 < argc)
+            config.populationSize = std::stoi(argv[++i]);
+        else if (arg == "--gen" && i + 1 < argc)
+            config.generations = std::stoi(argv[++i]);
+        else if (arg == "--games" && i + 1 < argc)
+            config.gamesPerEvaluation = std::stoi(argv[++i]);
+        else if (arg == "--mut" && i + 1 < argc)
+            config.mutationRate = std::stof(argv[++i]);
+        else if (arg == "--seed" && i + 1 < argc)
+            seed = static_cast<uint32_t>(std::stoull(argv[++i]));
+        else if (arg == "-o" && i + 1 < argc)
+            outputPath = argv[++i];
+        else if (arg == "--crossover" && i + 1 < argc)
+            config.crossoverRate = std::stof(argv[++i]);
     }
 
     GATrainer trainer(config, seed);
-    GAWeights best = trainer.run();
+    PDWeights best = trainer.run(outputPath);
 
-    std::cout << "\nCopy these values into GAWeights.h:" << std::endl;
-    std::cout << "    float aggregateHeight = " << best.aggregateHeight << "f;" << std::endl;
-    std::cout << "    float completeLines   = " << best.completeLines << "f;" << std::endl;
-    std::cout << "    float holes           = " << best.holes << "f;" << std::endl;
-    std::cout << "    float bumpiness       = " << best.bumpiness << "f;" << std::endl;
-    std::cout << "    float maxHeight       = " << best.maxHeight << "f;" << std::endl;
-    std::cout << "    float wellDepth       = " << best.wellDepth << "f;" << std::endl;
+    std::cout << "\nCopy these into your pd_weights.txt:" << std::endl;
+    std::cout << "landingHeight = "  << best.landingHeight  << std::endl;
+    std::cout << "erodedCells = "    << best.erodedCells    << std::endl;
+    std::cout << "rowTransitions = " << best.rowTransitions << std::endl;
+    std::cout << "colTransitions = " << best.colTransitions << std::endl;
+    std::cout << "holes = "          << best.holes          << std::endl;
+    std::cout << "wellSums = "       << best.wellSums       << std::endl;
 
     return 0;
 }

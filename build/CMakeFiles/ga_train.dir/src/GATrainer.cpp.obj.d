@@ -134,43 +134,32 @@ CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj: \
  D:/mingw64/include/c++/14.2.0/bits/stl_numeric.h \
  D:/mingw64/include/c++/14.2.0/pstl/glue_numeric_defs.h \
  D:/mingw64/include/c++/14.2.0/pstl/execution_defs.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/include/PDAIController.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System.hpp \
+ E:/novel/gameText/s101cmake-sfml-tetris-main/base2/include/PD.h \
+ E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector2.hpp \
+ E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Export.hpp \
  E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Config.hpp \
  E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Angle.hpp \
  E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Angle.inl \
  D:/mingw64/include/c++/14.2.0/cassert \
  D:/mingw64/x86_64-w64-mingw32/include/assert.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Clock.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Export.hpp \
- D:/mingw64/include/c++/14.2.0/chrono \
- D:/mingw64/include/c++/14.2.0/bits/chrono.h \
- D:/mingw64/include/c++/14.2.0/ratio D:/mingw64/include/c++/14.2.0/ctime \
- D:/mingw64/x86_64-w64-mingw32/include/time.h \
- D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
- D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
- D:/mingw64/x86_64-w64-mingw32/include/_timeval.h \
- D:/mingw64/x86_64-w64-mingw32/include/pthread_time.h \
- D:/mingw64/include/c++/14.2.0/bits/parse_numbers.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Err.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Exception.hpp \
- D:/mingw64/include/c++/14.2.0/stdexcept \
+ E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector2.inl \
+ D:/mingw64/include/c++/14.2.0/algorithm \
+ D:/mingw64/include/c++/14.2.0/bits/stl_algo.h \
+ D:/mingw64/include/c++/14.2.0/bits/algorithmfwd.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_heap.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_tempbuf.h \
+ D:/mingw64/include/c++/14.2.0/pstl/glue_algorithm_defs.h \
+ D:/mingw64/include/c++/14.2.0/cstring \
+ D:/mingw64/x86_64-w64-mingw32/include/string.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
+ D:/mingw64/include/c++/14.2.0/fstream \
+ D:/mingw64/include/c++/14.2.0/istream D:/mingw64/include/c++/14.2.0/ios \
  D:/mingw64/include/c++/14.2.0/exception \
  D:/mingw64/include/c++/14.2.0/bits/exception_ptr.h \
  D:/mingw64/include/c++/14.2.0/bits/cxxabi_init_exception.h \
  D:/mingw64/include/c++/14.2.0/typeinfo \
  D:/mingw64/include/c++/14.2.0/bits/nested_exception.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/FileInputStream.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
- D:/mingw64/include/c++/14.2.0/optional \
- D:/mingw64/include/c++/14.2.0/bits/enable_special_members.h \
- D:/mingw64/include/c++/14.2.0/filesystem \
- D:/mingw64/include/c++/14.2.0/bits/fs_fwd.h \
- D:/mingw64/include/c++/14.2.0/system_error \
- D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/error_constants.h \
- D:/mingw64/include/c++/14.2.0/bits/fs_path.h \
- D:/mingw64/include/c++/14.2.0/locale \
- D:/mingw64/include/c++/14.2.0/bits/locale_classes.h \
+ D:/mingw64/include/c++/14.2.0/bits/ios_base.h \
  D:/mingw64/include/c++/14.2.0/ext/atomicity.h \
  D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/gthr.h \
  D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/gthr-default.h \
@@ -180,164 +169,37 @@ CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj: \
  D:/mingw64/x86_64-w64-mingw32/include/corecrt_startup.h \
  D:/mingw64/x86_64-w64-mingw32/include/signal.h \
  D:/mingw64/x86_64-w64-mingw32/include/pthread_signal.h \
+ D:/mingw64/x86_64-w64-mingw32/include/time.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_timeval.h \
+ D:/mingw64/x86_64-w64-mingw32/include/pthread_time.h \
  D:/mingw64/x86_64-w64-mingw32/include/pthread_compat.h \
  D:/mingw64/x86_64-w64-mingw32/include/pthread_unistd.h \
  D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/atomic_word.h \
+ D:/mingw64/include/c++/14.2.0/bits/locale_classes.h \
  D:/mingw64/include/c++/14.2.0/bits/locale_classes.tcc \
+ D:/mingw64/include/c++/14.2.0/system_error \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/error_constants.h \
+ D:/mingw64/include/c++/14.2.0/stdexcept \
+ D:/mingw64/include/c++/14.2.0/streambuf \
+ D:/mingw64/include/c++/14.2.0/bits/streambuf.tcc \
+ D:/mingw64/include/c++/14.2.0/bits/basic_ios.h \
  D:/mingw64/include/c++/14.2.0/bits/locale_facets.h \
  D:/mingw64/include/c++/14.2.0/cwctype \
  D:/mingw64/x86_64-w64-mingw32/include/wctype.h \
  D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/ctype_base.h \
- D:/mingw64/include/c++/14.2.0/bits/ios_base.h \
- D:/mingw64/include/c++/14.2.0/streambuf \
- D:/mingw64/include/c++/14.2.0/bits/streambuf.tcc \
  D:/mingw64/include/c++/14.2.0/bits/streambuf_iterator.h \
  D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/ctype_inline.h \
  D:/mingw64/include/c++/14.2.0/bits/locale_facets.tcc \
- D:/mingw64/include/c++/14.2.0/bits/locale_facets_nonio.h \
- D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/time_members.h \
- D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/messages_members.h \
- D:/mingw64/include/c++/14.2.0/bits/codecvt.h \
- D:/mingw64/include/c++/14.2.0/bits/locale_facets_nonio.tcc \
- D:/mingw64/include/c++/14.2.0/bits/locale_conv.h \
- D:/mingw64/include/c++/14.2.0/iomanip \
- D:/mingw64/include/c++/14.2.0/bits/quoted_string.h \
- D:/mingw64/include/c++/14.2.0/sstream \
- D:/mingw64/include/c++/14.2.0/istream D:/mingw64/include/c++/14.2.0/ios \
- D:/mingw64/include/c++/14.2.0/bits/basic_ios.h \
  D:/mingw64/include/c++/14.2.0/bits/basic_ios.tcc \
  D:/mingw64/include/c++/14.2.0/ostream \
  D:/mingw64/include/c++/14.2.0/bits/ostream.tcc \
  D:/mingw64/include/c++/14.2.0/bits/istream.tcc \
- D:/mingw64/include/c++/14.2.0/bits/sstream.tcc \
- D:/mingw64/include/c++/14.2.0/codecvt \
- D:/mingw64/include/c++/14.2.0/ext/concurrence.h \
- D:/mingw64/include/c++/14.2.0/bits/shared_ptr.h \
- D:/mingw64/include/c++/14.2.0/bits/shared_ptr_base.h \
- D:/mingw64/include/c++/14.2.0/bits/allocated_ptr.h \
- D:/mingw64/include/c++/14.2.0/bits/unique_ptr.h \
- D:/mingw64/include/c++/14.2.0/ext/aligned_buffer.h \
- D:/mingw64/include/c++/14.2.0/bits/fs_dir.h \
- D:/mingw64/include/c++/14.2.0/bits/fs_ops.h \
- D:/mingw64/include/c++/14.2.0/memory \
- D:/mingw64/include/c++/14.2.0/bits/stl_tempbuf.h \
- D:/mingw64/include/c++/14.2.0/bits/stl_raw_storage_iter.h \
- D:/mingw64/include/c++/14.2.0/bits/align.h \
- D:/mingw64/include/c++/14.2.0/bits/shared_ptr_atomic.h \
- D:/mingw64/include/c++/14.2.0/bits/atomic_base.h \
- D:/mingw64/include/c++/14.2.0/bits/atomic_lockfree_defines.h \
- D:/mingw64/include/c++/14.2.0/backward/auto_ptr.h \
- D:/mingw64/include/c++/14.2.0/pstl/glue_memory_defs.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Sleep.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/String.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Utf.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Utf.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/String.inl \
- D:/mingw64/include/c++/14.2.0/iterator \
- D:/mingw64/include/c++/14.2.0/bits/stream_iterator.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Time.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Time.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector2.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector2.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector3.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/System/Vector3.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/include/GAWeights.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/include/Tetris.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/BlendMode.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Export.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/CircleShape.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Shape.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Color.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Color.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Drawable.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/PrimitiveType.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Rect.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Rect.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/RenderStates.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/CoordinateType.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/StencilMode.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Transform.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Transform.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Transformable.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/VertexArray.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Vertex.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/ConvexShape.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Font.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Glyph.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Texture.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Export.hpp \
- D:/mingw64/include/c++/14.2.0/unordered_map \
- D:/mingw64/include/c++/14.2.0/bits/unordered_map.h \
- D:/mingw64/include/c++/14.2.0/bits/hashtable.h \
- D:/mingw64/include/c++/14.2.0/bits/hashtable_policy.h \
- D:/mingw64/include/c++/14.2.0/bits/node_handle.h \
- D:/mingw64/include/c++/14.2.0/bits/erase_if.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Image.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/RectangleShape.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/RenderTarget.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/View.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/RenderTexture.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/ContextSettings.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/RenderWindow.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/VideoMode.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Window.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/WindowBase.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Vulkan.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/WindowEnums.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/WindowHandle.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/WindowBase.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Event.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Joystick.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Keyboard.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Mouse.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Sensor.hpp \
- D:/mingw64/include/c++/14.2.0/variant \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Event.inl \
- D:/mingw64/include/c++/14.2.0/utility \
- D:/mingw64/include/c++/14.2.0/bits/stl_relops.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Shader.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Glsl.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Glsl.inl \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Sprite.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/Text.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Graphics/VertexBuffer.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Clipboard.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Context.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Cursor.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Window/Touch.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/InputSoundFile.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/Export.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundFileReader.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundChannel.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/Listener.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/Music.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundStream.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundSource.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/AudioResource.hpp \
- D:/mingw64/include/c++/14.2.0/functional \
- D:/mingw64/include/c++/14.2.0/bits/std_function.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/OutputSoundFile.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundFileWriter.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/PlaybackDevice.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/Sound.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundBuffer.hpp \
- D:/mingw64/include/c++/14.2.0/unordered_set \
- D:/mingw64/include/c++/14.2.0/bits/unordered_set.h \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundBufferRecorder.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundRecorder.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundFileFactory.hpp \
- E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/sfml-src/include/SFML/Audio/SoundFileFactory.inl \
+ D:/mingw64/include/c++/14.2.0/bits/codecvt.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/basic_file.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/c++io.h \
+ D:/mingw64/include/c++/14.2.0/bits/fstream.tcc \
  D:/mingw64/include/c++/14.2.0/iostream \
- D:/mingw64/include/c++/14.2.0/algorithm \
- D:/mingw64/include/c++/14.2.0/bits/stl_algo.h \
- D:/mingw64/include/c++/14.2.0/bits/algorithmfwd.h \
- D:/mingw64/include/c++/14.2.0/bits/stl_heap.h \
- D:/mingw64/include/c++/14.2.0/pstl/glue_algorithm_defs.h \
- D:/mingw64/include/c++/14.2.0/cstring \
- D:/mingw64/x86_64-w64-mingw32/include/string.h \
- D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h
+ D:/mingw64/include/c++/14.2.0/sstream \
+ D:/mingw64/include/c++/14.2.0/bits/sstream.tcc

@@ -151,7 +151,6 @@ Tetris::Tetris()
     : tTiles(), tBackground(), tButtons(), tNum(), tTimer(), tCounter(), tGameOver(),
       sBackground(tBackground), sTiles(tTiles), sButtons(tButtons), sNum(tNum), sTimer(tTimer), sCounter(tCounter), sGameOver(tGameOver)
 {
-    autoPlayEnabled = false;
 }
 
 Tetris::~Tetris()
@@ -221,15 +220,7 @@ void Tetris::Initial(Texture *tex, RenderWindow *w)
     }
 }
 
-void Tetris::setAutoPlayEnabled(bool enabled)
-{
-    autoPlayEnabled = enabled;
-}
-
-bool Tetris::isAutoPlayEnabled() const
-{
-    return autoPlayEnabled;
-}
+// 兼容旧接口（inline 定义在头文件中，此处保留用于旧链接兼容）
 
 void Tetris::lockCurrentPiece()
 {
@@ -428,12 +419,13 @@ void Tetris::Logic()
     }
 
     // ==================== 消费意图并执行传统逻辑 ====================
-    if (!animationFlag && (!useAI || !fastAI))
+    // AI 模式下由 consumeIntent 驱动；手动模式下靠 Input() 设置的 dx/isRotate 等标志
+    if (useAI && !animationFlag)
     {
         consumeIntent();
     }
 
-    if (!animationFlag && (!useAI || !fastAI))
+    if (!animationFlag)
     {
         traditonLogic();
     }

@@ -98,46 +98,46 @@ CMakeFiles/ga_train.dir/src/GATrainer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ga_train.dir/src/GATrainer.cpp.s"
 	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\GATrainer.cpp -o CMakeFiles\ga_train.dir\src\GATrainer.cpp.s
 
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj: CMakeFiles/ga_train.dir/flags.make
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj: CMakeFiles/ga_train.dir/includes_CXX.rsp
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj: E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PDAIController.cpp
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj: CMakeFiles/ga_train.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj"
-	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj -MF CMakeFiles\ga_train.dir\src\PDAIController.cpp.obj.d -o CMakeFiles\ga_train.dir\src\PDAIController.cpp.obj -c E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PDAIController.cpp
+CMakeFiles/ga_train.dir/src/PD.cpp.obj: CMakeFiles/ga_train.dir/flags.make
+CMakeFiles/ga_train.dir/src/PD.cpp.obj: CMakeFiles/ga_train.dir/includes_CXX.rsp
+CMakeFiles/ga_train.dir/src/PD.cpp.obj: E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PD.cpp
+CMakeFiles/ga_train.dir/src/PD.cpp.obj: CMakeFiles/ga_train.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\novel\gameText\s101cmake-sfml-tetris-main\base2\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/ga_train.dir/src/PD.cpp.obj"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ga_train.dir/src/PD.cpp.obj -MF CMakeFiles\ga_train.dir\src\PD.cpp.obj.d -o CMakeFiles\ga_train.dir\src\PD.cpp.obj -c E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp
 
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ga_train.dir/src/PDAIController.cpp.i"
-	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PDAIController.cpp > CMakeFiles\ga_train.dir\src\PDAIController.cpp.i
+CMakeFiles/ga_train.dir/src/PD.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ga_train.dir/src/PD.cpp.i"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp > CMakeFiles\ga_train.dir\src\PD.cpp.i
 
-CMakeFiles/ga_train.dir/src/PDAIController.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ga_train.dir/src/PDAIController.cpp.s"
-	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PDAIController.cpp -o CMakeFiles\ga_train.dir\src\PDAIController.cpp.s
+CMakeFiles/ga_train.dir/src/PD.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ga_train.dir/src/PD.cpp.s"
+	D:\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\novel\gameText\s101cmake-sfml-tetris-main\base2\src\PD.cpp -o CMakeFiles\ga_train.dir\src\PD.cpp.s
 
 # Object files for target ga_train
 ga_train_OBJECTS = \
 "CMakeFiles/ga_train.dir/src/ga_train_main.cpp.obj" \
 "CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj" \
-"CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj"
+"CMakeFiles/ga_train.dir/src/PD.cpp.obj"
 
 # External object files for target ga_train
 ga_train_EXTERNAL_OBJECTS =
 
 bin/ga_train.exe: CMakeFiles/ga_train.dir/src/ga_train_main.cpp.obj
 bin/ga_train.exe: CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj
-bin/ga_train.exe: CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj
+bin/ga_train.exe: CMakeFiles/ga_train.dir/src/PD.cpp.obj
 bin/ga_train.exe: CMakeFiles/ga_train.dir/build.make
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-graphics-s-d.a
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-window-s-d.a
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-system-s-d.a
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-audio-s-d.a
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-network-s-d.a
-bin/ga_train.exe: _deps/sfml-build/lib/libfreetyped.a
-bin/ga_train.exe: _deps/sfml-build/lib/libvorbisfiled.a
-bin/ga_train.exe: _deps/sfml-build/lib/libvorbisencd.a
-bin/ga_train.exe: _deps/sfml-build/lib/libvorbisd.a
-bin/ga_train.exe: _deps/sfml-build/lib/libFLACd.a
-bin/ga_train.exe: _deps/sfml-build/lib/liboggd.a
-bin/ga_train.exe: _deps/sfml-build/lib/libsfml-system-s-d.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-graphics-s.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-window-s.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-system-s.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-audio-s.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-network-s.a
+bin/ga_train.exe: _deps/sfml-build/lib/libfreetype.a
+bin/ga_train.exe: _deps/sfml-build/lib/libvorbisfile.a
+bin/ga_train.exe: _deps/sfml-build/lib/libvorbisenc.a
+bin/ga_train.exe: _deps/sfml-build/lib/libvorbis.a
+bin/ga_train.exe: _deps/sfml-build/lib/libFLAC.a
+bin/ga_train.exe: _deps/sfml-build/lib/libogg.a
+bin/ga_train.exe: _deps/sfml-build/lib/libsfml-system-s.a
 bin/ga_train.exe: CMakeFiles/ga_train.dir/linkLibs.rsp
 bin/ga_train.exe: CMakeFiles/ga_train.dir/objects1.rsp
 bin/ga_train.exe: CMakeFiles/ga_train.dir/link.txt
