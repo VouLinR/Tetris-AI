@@ -7,10 +7,8 @@ set(CMAKE_DEPENDS_GENERATOR "MinGW Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "D:/mingw64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake"
   "D:/mingw64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake"
   "D:/mingw64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake"
-  "D:/mingw64/share/cmake-3.30/Modules/CMakeSystem.cmake.in"
   "D:/mingw64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake"
   "D:/mingw64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake"
   "D:/mingw64/share/cmake-3.30/Modules/ExternalProject.cmake"
@@ -38,7 +36,6 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
-  "CMakeFiles/3.30.4/CMakeSystem.cmake"
   "vorbis-populate-prefix/tmp/vorbis-populate-mkdirs.cmake"
   "vorbis-populate-prefix/tmp/vorbis-populate-gitclone.cmake"
   "vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-gitinfo.txt"

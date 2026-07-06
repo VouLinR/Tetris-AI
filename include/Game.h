@@ -4,6 +4,7 @@
 #include <iostream>
 #include <sstream>
 #include "Tetris.h"
+#include "PDAIController.h"
 
 #define  INFO_CORNER_X			560
 #define  INFO_CORNER_Y			290
@@ -49,12 +50,14 @@ public:
 	Texture tBackground, tTiles, tButtons, tSwitcher, tFrame, tCover, tScore, tGameOver;		//创建纹理对象
 	Sprite	sBackground, sTiles, sButtons, sSwitcher, sFrame, sCover, sScore, sGameOver;		//创建精灵对象
 	sf::IntRect ButtonRectStart, ButtonRectHold, ButtonRectLeft, ButtonRectRight;
+	sf::FloatRect ButtonRectAI1, ButtonRectAI2;
 	int ButtonState_Start, ButtonState_Hold;
 	Font font;
 	Text text;
 	SoundBuffer sbWin, sbBoom;
 	Sound soundWin, soundBoom;
 	Music bkMusic;
+	PDAIController player1AI, player2AI;
 	// A Clock starts counting as soon as it's created
 	sf::Clock gameClock, mouseClickTimer;
 
@@ -69,6 +72,7 @@ public:
 	void gameRun();
 
 	void DrawButton();
+	void DrawModeButtons();
 	void DrawResults();
 };
 

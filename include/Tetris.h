@@ -118,6 +118,11 @@ public:
 	void newShapeFunc();
 	void animationFunc(int i);
 	void isWin();
+	void setAutoPlayEnabled(bool enabled);
+	bool isAutoPlayEnabled() const;
+	void lockCurrentPiece();
+
+	bool autoPlayEnabled;
 };
 
 

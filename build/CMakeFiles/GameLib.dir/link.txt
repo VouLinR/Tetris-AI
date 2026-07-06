@@ -1,2 +1,2 @@
-D:\mingw64\bin\ar.exe qc libGameLib.a CMakeFiles/GameLib.dir/src/Game.cpp.obj CMakeFiles/GameLib.dir/src/Tetris.cpp.obj
+D:\mingw64\bin\ar.exe qc libGameLib.a CMakeFiles/GameLib.dir/src/Game.cpp.obj CMakeFiles/GameLib.dir/src/Tetris.cpp.obj CMakeFiles/GameLib.dir/src/PDAIController.cpp.obj
 D:\mingw64\bin\ranlib.exe libGameLib.a

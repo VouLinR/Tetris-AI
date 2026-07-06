@@ -1,5 +1,11 @@
 #include "Game.h"
 
+namespace
+{
+    constexpr float kToggleWidth = 128.0f;
+    constexpr float kToggleHeight = 34.0f;
+}
+
 Game::Game()
     :tTiles(), tBackground(), tButtons(), tSwitcher(), tFrame(), tCover(), tScore(), tGameOver(),
     sTiles(tTiles), sBackground(tBackground), sButtons(tButtons), sSwitcher(tSwitcher), sFrame(tFrame), sCover(tCover), sScore(tScore), sGameOver(tGameOver),
@@ -40,6 +46,10 @@ void Game::gameInitial()
     player2.role = rolePLAYER2;		//定义Tetris对象为player1
     player1.Initial(&tTiles, &window);		//将方块的素材传给Tetris对象，由Tetris对象绘制方块
     player2.Initial(&tTiles, &window);		//将方块的素材传给Tetris对象，由Tetris对象绘制方块
+        player1.setAutoPlayEnabled(false);
+        player2.setAutoPlayEnabled(false);
+    player1AI.setEnabled(false);
+    player2AI.setEnabled(false);
 }
 void Game::LoadMediaData()
 {
@@ -174,6 +184,10 @@ void Game::TextOut()
     initialY += CharacterSize;
     text.setPosition({ static_cast<float>(INFO_CORNER_X), static_cast<float>(initialY) });
     text.setString(L"退出： Esc键"); window.draw(text);
+
+    initialY += CharacterSize * 1.5f;
+    text.setPosition({ static_cast<float>(INFO_CORNER_X), static_cast<float>(initialY) });
+    text.setString(L"点击对应按钮切换 AI / 手动模式"); window.draw(text);
 }
 void Game::gameInput()
 {
@@ -237,6 +251,20 @@ void Game::gameInput()
                     if (imgSetNo > 4)//大于皮肤图的总数时候
                         imgSetNo = 1;//重新轮换皮肤图
                     LoadMediaData();
+                }
+
+                if (ButtonRectAI1.contains({ static_cast<float>(mouseButtonReleased->position.x), static_cast<float>(mouseButtonReleased->position.y) }))
+                {
+                    bool enabled = !player1.isAutoPlayEnabled();
+                    player1.setAutoPlayEnabled(enabled);
+                    player1AI.setEnabled(enabled);
+                }
+
+                if (ButtonRectAI2.contains({ static_cast<float>(mouseButtonReleased->position.x), static_cast<float>(mouseButtonReleased->position.y) }))
+                {
+                    bool enabled = !player2.isAutoPlayEnabled();
+                    player2.setAutoPlayEnabled(enabled);
+                    player2AI.setEnabled(enabled);
                 }
             }
         }
@@ -353,6 +381,41 @@ void Game::DrawButton()
     window.draw(sSwitcher);
     sSwitcher.rotate(sf::degrees(180));//还原角度
 
+    ButtonRectAI1.position.x = P1_STAGE_CORNER_X;
+    ButtonRectAI1.position.y = P1_FIELD_CORNER_Y + 2;
+    ButtonRectAI1.size.x = kToggleWidth;
+    ButtonRectAI1.size.y = kToggleHeight;
+
+    ButtonRectAI2.position.x = P2_STAGE_CORNER_X;
+    ButtonRectAI2.position.y = P2_FIELD_CORNER_Y + 2;
+    ButtonRectAI2.size.x = kToggleWidth;
+    ButtonRectAI2.size.y = kToggleHeight;
+
+}
+
+void Game::DrawModeButtons()
+{
+    RectangleShape button;
+    button.setOutlineThickness(2.0f);
+
+    auto drawToggle = [&](const FloatRect& rect, bool enabled, const std::wstring& label)
+        {
+            button.setPosition({ rect.position.x, rect.position.y });
+            button.setSize({ rect.size.x, rect.size.y });
+            button.setFillColor(enabled ? Color(64, 140, 92, 220) : Color(64, 64, 64, 220));
+            button.setOutlineColor(enabled ? Color(180, 255, 200, 255) : Color(180, 180, 180, 255));
+            window.draw(button);
+
+            text.setCharacterSize(18);
+            text.setStyle(Text::Bold);
+            text.setFillColor(Color::White);
+            text.setString(label);
+            text.setPosition({ rect.position.x + 12.0f, rect.position.y + 7.0f });
+            window.draw(text);
+        };
+
+    drawToggle(ButtonRectAI1, player1.isAutoPlayEnabled(), player1.isAutoPlayEnabled() ? L"P1 AI" : L"P1 手动");
+    drawToggle(ButtonRectAI2, player2.isAutoPlayEnabled(), player2.isAutoPlayEnabled() ? L"P2 AI" : L"P2 手动");
 }
 void Game::DrawResults()
 {
@@ -380,6 +443,11 @@ void Game::gameLogic()
     player1.timer += time;
     player2.timer += time;
 
+    if (player1.isAutoPlayEnabled())
+        player1AI.update(player1);
+    if (player2.isAutoPlayEnabled())
+        player2AI.update(player2);
+
     player1.Logic();
     player2.Logic();
     isGameOver = (player1.isGameOver || player2.isGameOver);
@@ -401,6 +469,7 @@ void Game::gameDraw()
     window.draw(sCover);
 
     DrawButton();
+    DrawModeButtons();
     TextOut();
     DrawResults();
 

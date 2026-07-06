@@ -5,6 +5,7 @@ Tetris::Tetris()
     :tTiles(), tBackground(), tButtons(), tNum(), tTimer(), tCounter(), tGameOver(),
     sBackground(tBackground), sTiles(tTiles), sButtons(tButtons), sNum(tNum), sTimer(tTimer), sCounter(tCounter), sGameOver(tGameOver)
 {
+    autoPlayEnabled = false;
 
 }
 
@@ -74,9 +75,29 @@ void Tetris::Initial(Texture* tex, RenderWindow* w)
         }
     }
 }
+
+void Tetris::setAutoPlayEnabled(bool enabled)
+{
+    autoPlayEnabled = enabled;
+}
+
+bool Tetris::isAutoPlayEnabled() const
+{
+    return autoPlayEnabled;
+}
+
+void Tetris::lockCurrentPiece()
+{
+    for (int i = 0; i < 4; ++i)
+    {
+        if (currentSquare[i].y >= 0 && currentSquare[i].y < FIELD_HEIGHT && currentSquare[i].x >= 0 && currentSquare[i].x < FIELD_WIDTH)
+            Field[currentSquare[i].y][currentSquare[i].x] = currentColorNum;
+    }
+    newShapeFlag = true;
+}
 void Tetris::Input(const std::optional<sf::Event>& event)
 {
-    if (!event)
+    if (!event || autoPlayEnabled)
         return;
 
     if (role == rolePLAYER1)//玩家1的按键响应

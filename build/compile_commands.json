@@ -13,6 +13,30 @@
 },
 {
   "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build",
+  "command": "D:\\mingw64\\bin\\g++.exe -DSFML_STATIC @CMakeFiles/GameLib.dir/includes_CXX.rsp -g -o CMakeFiles\\GameLib.dir\\src\\PDAIController.cpp.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\src\\PDAIController.cpp",
+  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PDAIController.cpp",
+  "output": "CMakeFiles/GameLib.dir/src/PDAIController.cpp.obj"
+},
+{
+  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build",
+  "command": "D:\\mingw64\\bin\\g++.exe -DGA_TRAIN_BUILD -DSFML_STATIC @CMakeFiles/ga_train.dir/includes_CXX.rsp -g -o CMakeFiles\\ga_train.dir\\src\\ga_train_main.cpp.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\src\\ga_train_main.cpp",
+  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/ga_train_main.cpp",
+  "output": "CMakeFiles/ga_train.dir/src/ga_train_main.cpp.obj"
+},
+{
+  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build",
+  "command": "D:\\mingw64\\bin\\g++.exe -DGA_TRAIN_BUILD -DSFML_STATIC @CMakeFiles/ga_train.dir/includes_CXX.rsp -g -o CMakeFiles\\ga_train.dir\\src\\GATrainer.cpp.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\src\\GATrainer.cpp",
+  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/GATrainer.cpp",
+  "output": "CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj"
+},
+{
+  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build",
+  "command": "D:\\mingw64\\bin\\g++.exe -DGA_TRAIN_BUILD -DSFML_STATIC @CMakeFiles/ga_train.dir/includes_CXX.rsp -g -o CMakeFiles\\ga_train.dir\\src\\PDAIController.cpp.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\src\\PDAIController.cpp",
+  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/PDAIController.cpp",
+  "output": "CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj"
+},
+{
+  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build",
   "command": "D:\\mingw64\\bin\\g++.exe -DSFML_STATIC @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\src\\main.cpp.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\src\\main.cpp",
   "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/src/main.cpp",
   "output": "CMakeFiles/main.dir/src/main.cpp.obj"
@@ -1207,14 +1231,14 @@
 },
 {
   "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-build/lib",
-  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/vorbisfile.dir/includes_C.rsp -g -o CMakeFiles\\vorbisfile.dir\\vorbisfile.c.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\build\\_deps\\vorbis-src\\lib\\vorbisfile.c",
-  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-src/lib/vorbisfile.c",
-  "output": "_deps/vorbis-build/lib/CMakeFiles/vorbisfile.dir/vorbisfile.c.obj"
-},
-{
-  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-build/lib",
   "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/vorbisenc.dir/includes_C.rsp -g -o CMakeFiles\\vorbisenc.dir\\vorbisenc.c.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\build\\_deps\\vorbis-src\\lib\\vorbisenc.c",
   "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-src/lib/vorbisenc.c",
   "output": "_deps/vorbis-build/lib/CMakeFiles/vorbisenc.dir/vorbisenc.c.obj"
+},
+{
+  "directory": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-build/lib",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/vorbisfile.dir/includes_C.rsp -g -o CMakeFiles\\vorbisfile.dir\\vorbisfile.c.obj -c E:\\novel\\gameText\\s101cmake-sfml-tetris-main\\base2\\build\\_deps\\vorbis-src\\lib\\vorbisfile.c",
+  "file": "E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/vorbis-src/lib/vorbisfile.c",
+  "output": "_deps/vorbis-build/lib/CMakeFiles/vorbisfile.dir/vorbisfile.c.obj"
 }
 ]

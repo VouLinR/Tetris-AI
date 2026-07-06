@@ -1,4 +1,5 @@
 E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/CMakeFiles/GameLib.dir
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/CMakeFiles/ga_train.dir
 E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/CMakeFiles/main.dir
 E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/CMakeFiles/package.dir
 E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/CMakeFiles/package_source.dir

@@ -24,15 +24,16 @@ FetchContent_MakeAvailable(SFML)
 add_library(GameLib
     src/Game.cpp
     src/Tetris.cpp
+    src/PDAIController.cpp
 )
 
 # 头文件目录
-target_include_directories(GameLib PUBLIC 
+target_include_directories(GameLib PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
 
 # 链接库
-target_link_libraries(GameLib 
+target_link_libraries(GameLib
     PUBLIC
         SFML::Graphics
         SFML::Window
@@ -40,6 +41,30 @@ target_link_libraries(GameLib
         SFML::Audio
         SFML::Network
 )
+
+# GA 训练器目标（命令行工具，无窗口渲染，但链所有 SFML 以满足头文件依赖）
+add_executable(ga_train
+    src/ga_train_main.cpp
+    src/GATrainer.cpp
+    src/PDAIController.cpp
+)
+target_include_directories(ga_train PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_compile_features(ga_train PRIVATE cxx_std_17)
+target_compile_definitions(ga_train PRIVATE GA_TRAIN_BUILD)
+target_link_libraries(ga_train
+    PUBLIC
+        SFML::Graphics
+        SFML::Window
+        SFML::System
+        SFML::Audio
+        SFML::Network
+)
+if(WIN32 AND (CMAKE_CXX_COMPILER_ID STREQUAL "GNU" OR (CMAKE_CXX_COMPILER_ID STREQUAL "Clang")))
+  target_link_libraries(ga_train PRIVATE
+      -static-libgcc
+      -static-libstdc++
+    )
+endif()
 
 add_executable(main src/main.cpp)   # 创建可执行文件目标
 target_compile_features(main PRIVATE cxx_std_17)

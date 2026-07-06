@@ -204,6 +204,19 @@ GameLib/fast:
 .PHONY : GameLib/fast
 
 #=============================================================================
+# Target rules for targets named ga_train
+
+# Build rule for target.
+ga_train: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 ga_train
+.PHONY : ga_train
+
+# fast build rule for target.
+ga_train/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/build
+.PHONY : ga_train/fast
+
+#=============================================================================
 # Target rules for targets named main
 
 # Build rule for target.
@@ -385,6 +398,30 @@ vorbisfile/fast:
 	$(MAKE) $(MAKESILENT) -f _deps\vorbis-build\lib\CMakeFiles\vorbisfile.dir\build.make _deps/vorbis-build/lib/CMakeFiles/vorbisfile.dir/build
 .PHONY : vorbisfile/fast
 
+src/GATrainer.obj: src/GATrainer.cpp.obj
+.PHONY : src/GATrainer.obj
+
+# target to build an object file
+src/GATrainer.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/GATrainer.cpp.obj
+.PHONY : src/GATrainer.cpp.obj
+
+src/GATrainer.i: src/GATrainer.cpp.i
+.PHONY : src/GATrainer.i
+
+# target to preprocess a source file
+src/GATrainer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/GATrainer.cpp.i
+.PHONY : src/GATrainer.cpp.i
+
+src/GATrainer.s: src/GATrainer.cpp.s
+.PHONY : src/GATrainer.s
+
+# target to generate assembly for a file
+src/GATrainer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/GATrainer.cpp.s
+.PHONY : src/GATrainer.cpp.s
+
 src/Game.obj: src/Game.cpp.obj
 .PHONY : src/Game.obj
 
@@ -409,6 +446,33 @@ src/Game.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Game.cpp.s
 .PHONY : src/Game.cpp.s
 
+src/PDAIController.obj: src/PDAIController.cpp.obj
+.PHONY : src/PDAIController.obj
+
+# target to build an object file
+src/PDAIController.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.obj
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.obj
+.PHONY : src/PDAIController.cpp.obj
+
+src/PDAIController.i: src/PDAIController.cpp.i
+.PHONY : src/PDAIController.i
+
+# target to preprocess a source file
+src/PDAIController.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.i
+.PHONY : src/PDAIController.cpp.i
+
+src/PDAIController.s: src/PDAIController.cpp.s
+.PHONY : src/PDAIController.s
+
+# target to generate assembly for a file
+src/PDAIController.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/PDAIController.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/PDAIController.cpp.s
+.PHONY : src/PDAIController.cpp.s
+
 src/Tetris.obj: src/Tetris.cpp.obj
 .PHONY : src/Tetris.obj
 
@@ -432,6 +496,30 @@ src/Tetris.s: src/Tetris.cpp.s
 src/Tetris.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GameLib.dir\build.make CMakeFiles/GameLib.dir/src/Tetris.cpp.s
 .PHONY : src/Tetris.cpp.s
+
+src/ga_train_main.obj: src/ga_train_main.cpp.obj
+.PHONY : src/ga_train_main.obj
+
+# target to build an object file
+src/ga_train_main.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/ga_train_main.cpp.obj
+.PHONY : src/ga_train_main.cpp.obj
+
+src/ga_train_main.i: src/ga_train_main.cpp.i
+.PHONY : src/ga_train_main.i
+
+# target to preprocess a source file
+src/ga_train_main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/ga_train_main.cpp.i
+.PHONY : src/ga_train_main.cpp.i
+
+src/ga_train_main.s: src/ga_train_main.cpp.s
+.PHONY : src/ga_train_main.s
+
+# target to generate assembly for a file
+src/ga_train_main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\ga_train.dir\build.make CMakeFiles/ga_train.dir/src/ga_train_main.cpp.s
+.PHONY : src/ga_train_main.cpp.s
 
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
@@ -476,6 +564,7 @@ help:
 	@echo ... GameLib
 	@echo ... benchmark_residual
 	@echo ... freetype
+	@echo ... ga_train
 	@echo ... main
 	@echo ... ogg
 	@echo ... sfml-audio
@@ -487,12 +576,21 @@ help:
 	@echo ... vorbis
 	@echo ... vorbisenc
 	@echo ... vorbisfile
+	@echo ... src/GATrainer.obj
+	@echo ... src/GATrainer.i
+	@echo ... src/GATrainer.s
 	@echo ... src/Game.obj
 	@echo ... src/Game.i
 	@echo ... src/Game.s
+	@echo ... src/PDAIController.obj
+	@echo ... src/PDAIController.i
+	@echo ... src/PDAIController.s
 	@echo ... src/Tetris.obj
 	@echo ... src/Tetris.i
 	@echo ... src/Tetris.s
+	@echo ... src/ga_train_main.obj
+	@echo ... src/ga_train_main.i
+	@echo ... src/ga_train_main.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
