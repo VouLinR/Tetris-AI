@@ -24,7 +24,7 @@ FetchContent_MakeAvailable(SFML)
 add_library(GameLib
     src/Game.cpp
     src/Tetris.cpp
-    src/PDAIController.cpp
+    src/PD.cpp
 )
 
 # 头文件目录
