@@ -40,6 +40,11 @@ void Game::gameInitial()
     player2.role = rolePLAYER2;		//定义Tetris对象为player1
     player1.Initial(&tTiles, &window);		//将方块的素材传给Tetris对象，由Tetris对象绘制方块
     player2.Initial(&tTiles, &window);		//将方块的素材传给Tetris对象，由Tetris对象绘制方块
+
+    // 同步AI状态和快速模式
+    player1.useAI = player1AI;
+    player2.useAI = player2AI;
+    Tetris::fastAI = fastAIMode;
 }
 void Game::LoadMediaData()
 {
@@ -192,6 +197,32 @@ void Game::gameInput()
             {
                 window.close();  //窗口可以移动、调整大小和最小化。但是如果要关闭，需要自己去调用close()函数
                 isGameQuit = true;
+            }
+            // F1: 切换玩家1的AI托管
+            if (KeyReleased->scancode == sf::Keyboard::Scancode::F1)
+            {
+                player1AI = !player1AI;
+                player1.useAI = player1AI;
+            }
+            // F2: 切换玩家2的AI托管
+            if (KeyReleased->scancode == sf::Keyboard::Scancode::F2)
+            {
+                player2AI = !player2AI;
+                player2.useAI = player2AI;
+            }
+            // 数字键1: 切换快速AI模式（一帧完成所有动作）
+            if (KeyReleased->scancode == sf::Keyboard::Scancode::Num1 ||
+                KeyReleased->scancode == sf::Keyboard::Scancode::Numpad1)
+            {
+                fastAIMode = !fastAIMode;
+                Tetris::fastAI = fastAIMode;
+            }
+            // 数字键2: 切换常速AI模式（每帧一步，方便观察AI思考）
+            if (KeyReleased->scancode == sf::Keyboard::Scancode::Num2 ||
+                KeyReleased->scancode == sf::Keyboard::Scancode::Numpad2)
+            {
+                fastAIMode = false;
+                Tetris::fastAI = false;
             }
         }
 
@@ -403,6 +434,7 @@ void Game::gameDraw()
     DrawButton();
     TextOut();
     DrawResults();
+    DrawAIStatus();
 
     window.display();				//把显示缓冲区的内容，显示在屏幕上。SFML采用的是双缓冲机制
 }
@@ -430,4 +462,41 @@ void Game::gameRun()
             gameDraw();
         }
     } while (!isGameQuit);
+}
+
+void Game::DrawAIStatus()
+{
+    int CharacterSize = 18;
+    text.setCharacterSize(CharacterSize);
+    text.setStyle(Text::Bold);
+
+    // 玩家1 AI状态
+    text.setPosition({ static_cast<float>(P1_STAGE_CORNER_X),
+                       static_cast<float>(P1_STAGE_CORNER_Y - 25) });
+    if (player1AI) {
+        text.setFillColor(Color(0, 255, 0, 255));
+        if (fastAIMode)
+            text.setString(L"AI-P1: 快速 (F1关 | 2减速)");
+        else
+            text.setString(L"AI-P1: 常速 (F1关 | 1加速)");
+    } else {
+        text.setFillColor(Color(128, 128, 128, 255));
+        text.setString(L"P1: 手动 (F1开AI)");
+    }
+    window.draw(text);
+
+    // 玩家2 AI状态
+    text.setPosition({ static_cast<float>(P2_STAGE_CORNER_X),
+                       static_cast<float>(P2_STAGE_CORNER_Y - 25) });
+    if (player2AI) {
+        text.setFillColor(Color(0, 255, 0, 255));
+        if (fastAIMode)
+            text.setString(L"AI-P2: 快速 (F2关 | 2减速)");
+        else
+            text.setString(L"AI-P2: 常速 (F2关 | 1加速)");
+    } else {
+        text.setFillColor(Color(128, 128, 128, 255));
+        text.setString(L"P2: 手动 (F2开AI)");
+    }
+    window.draw(text);
 }

@@ -1,6 +1,133 @@
 #include "Tetris.h"
 #define DELAYVALUE 0.5
 
+// AI加速模式全局开关
+bool Tetris::fastAI = true;
+
+// ============================================================================
+// simulateRotate: 纯顺时针旋转（无墙踢），用于AI枚举旋转状态
+// ============================================================================
+std::vector<sf::Vector2i> Tetris::simulateRotate(
+    const std::vector<sf::Vector2i>& sq)
+{
+    std::vector<sf::Vector2i> result = sq;
+    // 以第一个单元格为旋转中心
+    sf::Vector2i p = result[0];
+    for (int i = 0; i < 4; i++) {
+        int x = result[i].y - p.y;  // 原Y差值 → 新X
+        int y = result[i].x - p.x;  // 原X差值 → 新Y
+        result[i].x = p.x - x;      // 新X = 中心 - 新差值
+        result[i].y = p.y + y;      // 新Y = 中心 + 新差值
+    }
+    return result;
+}
+
+// ============================================================================
+// aiChoosePD: PD决策核心 —— 枚举所有旋转×所有列，选最优落点
+// ============================================================================
+void Tetris::aiChoosePD(int& outRotation, int& outX, const PDWeights& w)
+{
+    // ---- 步骤1: 将当前方块坐标转换为舞台坐标（减去4行buffer）并保存 ----
+    std::vector<sf::Vector2i> base(4);
+    for (int i = 0; i < 4; i++) {
+        base[i] = currentSquare[i];
+        base[i].y -= 4;  // Field坐标 → Stage坐标
+    }
+
+    // ---- 步骤2: 准备舞台棋盘（Field[4..23] → stage[0..19]） ----
+    int stageField[PD_STAGE_HEIGHT][PD_STAGE_WIDTH] = {0};
+    for (int r = 0; r < PD_STAGE_HEIGHT; r++) {
+        for (int c = 0; c < PD_STAGE_WIDTH; c++) {
+            stageField[r][c] = Field[r + 4][c] ? 1 : 0;
+        }
+    }
+
+    double bestScore = -1e30;
+    int bestRot = 0, bestCol = 0;
+
+    // ---- 步骤3: 枚举4种旋转 × 10个列位置 ----
+    for (int rot = 0; rot < 4; rot++) {
+        // 生成rot次旋转后的方块坐标
+        std::vector<sf::Vector2i> rotSq = base;
+        for (int r = 0; r < rot; r++) {
+            rotSq = simulateRotate(rotSq);
+        }
+
+        // 找到当前旋转形状的最小X坐标（用于水平对齐）
+        int minX = rotSq[0].x;
+        for (auto& b : rotSq)
+            if (b.x < minX) minX = b.x;
+
+        // 枚举所有可能的列偏移
+        for (int col = 0; col < PD_STAGE_WIDTH; col++) {
+            std::vector<sf::Vector2i> cand = rotSq;
+            int dx = col - minX;
+            bool oob = false;
+            for (auto& b : cand) {
+                b.x += dx;
+                if (b.x < 0 || b.x >= PD_STAGE_WIDTH) {
+                    oob = true;
+                    break;
+                }
+            }
+            if (oob) continue;  // 越界，跳过
+
+            // 模拟落块 + 消行
+            SimulationResult sr = simulateLockPD(cand, stageField);
+            if (!sr.valid) continue;  // 非法落点，跳过
+
+            // PD评估
+            double score = evalPD(sr, w);
+            if (score > bestScore) {
+                bestScore = score;
+                bestRot = rot;
+                bestCol = col;
+            }
+        }
+    }
+
+    // ---- 步骤4: 返回最优旋转次数和目标列 ----
+    outRotation = bestRot;
+    outX = bestCol;
+}
+
+// ============================================================================
+// consumeIntent: 将InputIntent翻译为本帧内部控制标志
+// ============================================================================
+void Tetris::consumeIntent()
+{
+    // 硬降优先：取消其他本帧输入，只执行硬降
+    if (intent.hardDrop) {
+        isHardDrop = true;
+        intent.hardDrop = false;
+        intent.moveX = 0;
+        intent.softDrop = false;
+        intent.rotateDir = 0;
+    }
+
+    // 软降：控制当前帧的 delay
+    if (intent.softDrop) {
+        delay = DELAYVALUE / 10;
+    } else {
+        delay = DELAYVALUE;
+    }
+
+    // 水平移动：保持按下即持续移动
+    dx = intent.moveX;
+
+    // 旋转（一次性消费）
+    if (intent.rotateDir != 0 && currentShapeNum != shapeO) {
+        isRotate = true;
+        intent.rotateDir = 0;
+    }
+
+    // Hold交换（一次性消费）
+    if (intent.hold) {
+        isHold = true;
+        intent.hold = false;
+    }
+}
+
 Tetris::Tetris()
     :tTiles(), tBackground(), tButtons(), tNum(), tTimer(), tCounter(), tGameOver(),
     sBackground(tBackground), sTiles(tTiles), sButtons(tButtons), sNum(tNum), sTimer(tTimer), sCounter(tCounter), sGameOver(tGameOver)
@@ -76,6 +203,10 @@ void Tetris::Initial(Texture* tex, RenderWindow* w)
 }
 void Tetris::Input(const std::optional<sf::Event>& event)
 {
+    // AI托管模式下，跳过手动按键输入
+    if (useAI)
+        return;
+
     if (!event)
         return;
 
@@ -171,9 +302,77 @@ void Tetris::traditonLogic()
 }
 void Tetris::Logic()
 {
-    if (!animationFlag)
+    // ==================== AI规划：新方块出现时，调用PD决策 ====================
+    if (useAI && !aiPlanning && !animationFlag && !newShapeFlag) {
+        int bestRot, bestCol;
+        aiChoosePD(bestRot, bestCol);
+        aiRotLeft = bestRot;
+        aiTargetCol = bestCol;
+        aiPlanning = true;
+    }
+
+    // ==================== AI执行：按计划 → 旋转 → 平移 → 硬降 ====================
+    if (useAI && aiPlanning) {
+        if (fastAI) {
+            // 快速模式：一帧内执行完所有动作（旋转→移动→硬降）
+            int safety = 0;
+            while (!animationFlag && !newShapeFlag && safety++ < 200) {
+                if (aiRotLeft > 0) {
+                    intent.rotateDir = 1;
+                    aiRotLeft--;
+                } else {
+                    int minX = currentSquare[0].x;
+                    for (int i = 1; i < 4; ++i)
+                        if (currentSquare[i].x < minX) minX = currentSquare[i].x;
+
+                    if (minX < aiTargetCol) {
+                        intent.moveX = 1;
+                    } else if (minX > aiTargetCol) {
+                        intent.moveX = -1;
+                    } else {
+                        intent.hardDrop = true;
+                        aiPlanning = false;  // 本轮规划执行完毕
+                    }
+                }
+
+                consumeIntent();
+                timer = delay + 1.0f;
+                traditonLogic();
+
+                if (animationFlag || newShapeFlag) break;
+            }
+        } else {
+            // 常速模式：每帧只执行一步（方便观察AI思考过程）
+            if (aiRotLeft > 0) {
+                intent.rotateDir = 1;
+                aiRotLeft--;
+            } else {
+                int minX = currentSquare[0].x;
+                for (int i = 1; i < 4; ++i)
+                    if (currentSquare[i].x < minX) minX = currentSquare[i].x;
+
+                if (minX < aiTargetCol) {
+                    intent.moveX = 1;
+                } else if (minX > aiTargetCol) {
+                    intent.moveX = -1;
+                } else {
+                    intent.hardDrop = true;
+                    aiPlanning = false;
+                }
+            }
+        }
+    }
+
+    // ==================== 消费意图并执行传统逻辑 ====================
+    if (!animationFlag && (!useAI || !fastAI)) {
+        consumeIntent();
+    }
+
+    if (!animationFlag && (!useAI || !fastAI)) {
         traditonLogic();
-    //如果有消行，则等动画结束再new新的方块
+    }
+
+    // ==================== 新方块生成 / 消行动画 ====================
     if (newShapeFlag)
     {
         if (animationFlag == false)

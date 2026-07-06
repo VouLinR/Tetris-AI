@@ -58,6 +58,11 @@ public:
 	// A Clock starts counting as soon as it's created
 	sf::Clock gameClock, mouseClickTimer;
 
+	// AI控制开关
+	bool player1AI = false;   // F1 切换玩家1的AI托管
+	bool player2AI = false;   // F2 切换玩家2的AI托管
+	bool fastAIMode = true;   // 1 切换AI加速模式，2 切换AI常速模式
+
 	void gameInitial();
 	void LoadMediaData();
 	void TextOut();
@@ -70,5 +75,6 @@ public:
 
 	void DrawButton();
 	void DrawResults();
+	void DrawAIStatus();  // 绘制AI状态提示
 };
 

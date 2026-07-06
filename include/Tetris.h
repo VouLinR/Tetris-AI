@@ -11,6 +11,8 @@
 #include <SFML/Audio.hpp>
 #include <iostream>
 #include <sstream>
+#include <vector>
+#include "PD.h"
 
 #define  GRIDSIZE 35
 #define  STAGE_WIDTH	10
@@ -59,6 +61,15 @@ using namespace sf;			//SFML中的每个类都位于该命名空间之下，不�
 
 static int holdcolorNum, holdShapeNum;
 static Vector2i holdSquare[4];
+
+// AI输入意图结构体：将决策（旋转次数、目标列）翻译为逐帧操作
+struct InputIntent {
+    int moveX = 0;       // -1左移, 0不动, 1右移
+    int rotateDir = 0;   // 1顺时针旋转（一次性消费）
+    bool softDrop = false;
+    bool hardDrop = false;
+    bool hold = false;
+};
 
 class Tetris
 {
@@ -118,6 +129,25 @@ public:
 	void newShapeFunc();
 	void animationFunc(int i);
 	void isWin();
+
+	// ==================== AI (PD算法) 支持 ====================
+	bool useAI = false;           // 是否启用AI托管
+	bool aiPlanning = false;      // AI是否正在规划中
+	int aiTargetCol = 0;          // AI目标列
+	int aiRotLeft = 0;            // AI剩余旋转次数
+	InputIntent intent;           // AI输入意图（替代手动按键）
+	static bool fastAI;           // AI加速模式（全局开关）
+
+	// PD决策：枚举所有旋转×列，选最优落点
+	void aiChoosePD(int& outRotation, int& outX,
+	                const PDWeights& w = PDWeightsPreset::Dellacherie);
+
+	// 将InputIntent翻译为本帧内部控制标志
+	void consumeIntent();
+
+	// 纯旋转模拟（无墙踢），用于AI枚举旋转状态
+	static std::vector<sf::Vector2i> simulateRotate(
+	    const std::vector<sf::Vector2i>& sq);
 };
 
 
