@@ -1,0 +1,14 @@
+# Target labels
+ freetype-populate
+# Source files and their labels
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/CMakeFiles/freetype-populate
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/CMakeFiles/freetype-populate.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update.rule

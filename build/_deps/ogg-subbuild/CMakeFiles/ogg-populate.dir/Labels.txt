@@ -1,0 +1,14 @@
+# Target labels
+ ogg-populate
+# Source files and their labels
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/CMakeFiles/ogg-populate
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/CMakeFiles/ogg-populate.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test.rule
+E:/novel/gameText/s101cmake-sfml-tetris-main/base2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update.rule
